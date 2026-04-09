@@ -1,0 +1,5 @@
+node_modules/
+uploads/profiles/*.jpg
+uploads/profiles/*.jpeg
+uploads/profiles/*.png
+.env
